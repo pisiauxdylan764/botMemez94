@@ -1,0 +1,15 @@
+{
+  "signups": [
+    {
+      "userId": "1402796614980206613",
+      "username": "aera_yxqs#0",
+      "role": "player",
+      "teamName": "Memez"
+    }
+  ],
+  "currentSignupMessage": {
+    "channelId": "1506244164231233587",
+    "messageId": "1506803911317524641"
+  },
+  "tournaments": []
+}
